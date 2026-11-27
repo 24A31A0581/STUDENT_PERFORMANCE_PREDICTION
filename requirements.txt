@@ -1,0 +1,12 @@
+# Runtime (serving). Versions are pinned because the trained models are pickles:
+# scikit-learn / lightgbm / xgboost / numpy / pandas must match the training environment.
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+pydantic==2.13.5
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+xgboost==3.4.1
+joblib==1.6.0

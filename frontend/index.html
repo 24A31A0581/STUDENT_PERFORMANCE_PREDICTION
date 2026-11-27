@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EarlyLens — early-warning for student academic risk</title>
+<meta name="description" content="Stage-aware, uncertainty-calibrated, fairness-audited early warning for student academic risk.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%230f766e' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%230f766e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <div class="brand"><span class="logo" aria-hidden="true"></span><div><b>EarlyLens</b><small>Early-warning for student academic risk</small></div></div>
+    <nav class="tabs" role="tablist" id="tabs">
+      <button role="tab" data-tab="predict" aria-selected="true">Assess a student</button>
+      <button role="tab" data-tab="evidence" aria-selected="false">Evidence</button>
+      <button role="tab" data-tab="fairness" aria-selected="false">Fairness audit</button>
+      <button role="tab" data-tab="about" aria-selected="false">Method &amp; limits</button>
+    </nav>
+    <span class="health" id="health" title="API status">…</span>
+  </div>
+</header>
+<main class="wrap">
+  <section id="tab-predict" class="tab"></section>
+  <section id="tab-evidence" class="tab" hidden></section>
+  <section id="tab-fairness" class="tab" hidden></section>
+  <section id="tab-about" class="tab" hidden></section>
+</main>
+<footer class="wrap foot">Research prototype on the public UCI Student Performance data. Decision support only — never a substitute for a counsellor's judgement.</footer>
+<script src="app.js"></script>
+</body>
+</html>
